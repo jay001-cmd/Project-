@@ -1,0 +1,510 @@
+*{
+   
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color:#008080;
+    color: #333;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+   
+}
+body{
+    overflow-x: hidden;
+    margin: 0px;
+    padding: 0px;
+    background-color: #eefeee;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    list-style: none;
+
+}
+ul li:hover{
+    border-bottom: solid 1px;
+    cursor: pointer;
+    
+}
+.homePage{
+    display: flex;
+    justify-content: center;
+
+
+}
+.homePage .sec1{
+    background-color: #eefeee;
+    width: 45%;
+    height: 500px;
+    margin-top: 40px;
+   
+    
+}
+.homePage .sec2{
+    background-color: #eefeee;
+    width: 45%;
+    height: 500px;
+    margin-top: 40px;
+   
+    
+}
+.aboutMe{
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+
+
+}
+.aboutMe .sec1{
+    background-color: #eefeee;
+    width: 45%;
+    height: 500px;
+    margin-top: 40px;
+   
+    
+}
+.aboutMe .sec2{
+    background-color: #eefeee;
+    width: 45%;
+    height: 500px;
+    margin-top: 40px;
+   
+    
+}
+.sec1 .div1{
+    background-color: #333;
+    width: 80%;
+    height: 300px;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+
+
+}
+.div1 .photo{
+    background-color: #008080;
+    border-radius: 50%;
+    height: 220px;
+    width: 40%;
+    position: relative;
+    top: 35px;
+    left: 3px;
+}
+.div1 .photo img{
+    height: 220px;
+    width: 100%;
+    border-radius: 50%;
+
+
+}
+.info{
+    margin-top: 50px;
+}
+
+.info h2{
+   color: #008080;
+}
+.info h3{
+    color: #008080;
+}
+.info p{
+    color: #eefeee;
+}
+.sec2 .button{
+    display: flex;
+    justify-content: space-evenly;
+}
+.button p{
+    color: #008080;
+    border: solid 1px #333;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;   
+}
+.button p:hover{
+    background-color: #008080;
+    color: #eefeee;
+}
+.sec2 p{
+   margin-top: 100px;
+}
+.sec2 li{
+    color: #008080;
+    padding: 5px;
+}
+.skillBg{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+   
+    
+}
+.skillBg div{
+    background-color: #008080;
+    width: 27%;
+    height: 250px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+.skillBg div img{
+    width: 100%;
+    
+}
+.eduBg{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.eduBg div{
+    background-color: #008080;
+    width: 27%;
+    height: 250px;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
+.eduBg div h2{
+    color: #333;
+    text-align: center;
+}
+.eduBg div p{
+    color: #eefeee;
+    padding-left: 40px;
+    font-size: 18px;
+    
+
+}
+.proSec{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+
+}
+.proSec div{
+    background-color: #008080;
+    width: 27%;
+    height: 250px;
+    border-radius: 20px;
+
+}
+.proSec div img{
+    width: 100%;
+    border-radius: 20px;
+    height: 250px;
+}
+.conSec{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+}
+.con1 input{
+    background-color: #008080;
+    color: #eefeee; 
+    width: 40%;
+    padding: 10px;
+    margin-left: 100px;
+}
+.con2 input{
+    background-color: #008080;
+    color: #eefeee;
+    width: 40%;
+    padding: 10px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.con4 input{
+    background-color: #008080;
+    color: #eefeee;
+    width: 10%;
+    padding: 5px;
+    margin: auto;
+    margin-top: 20px;
+    position: relative;
+    left: 630px;
+    
+}
+.con4{
+    position: relative;
+   
+}
+.con3 textarea{
+    margin: auto;
+    margin-top: 20px;
+    position: relative;
+    left: 100px;
+    background-color: #008080;
+    color: #eefeee;
+}
+footer{
+    padding: 20px;
+    color: #eefeee;
+    background-color: #008080;
+    margin-top: 60px;
+    text-align: center;
+}
+@media screen and (max-width:600px){
+    header{
+        width: 100%;
+        background-color:#008080;
+        height: 60px;
+        font-size: 10px;
+        position: sticky;
+        top: 0px;
+        z-index: 999;
+    }
+    .homePage{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+
+}
+.homePage .sec1{
+    background-color: #eefeee;
+    width: 100%;
+    height: 400px;
+    margin-top: 5px;
+    font-size: 10px;
+   
+    
+}
+.homePage .sec2{
+    background-color: #eefeee;
+    width: 100%;
+    height: 400px;
+    margin-top: 5px;
+   
+   
+    
+}
+.sec1 .div1{
+    background-color: #333;
+    width: 90%;
+    height: 200px;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+
+
+}
+.div1 .photo{
+    background-color: #008080;
+    border-radius: 50%;
+    height: 120px;
+    width: 35%;
+    position: relative;
+    top: 35px;
+    left: 3px;
+}
+.div1 .photo img{
+    height: 120px;
+    width: 100%;
+    border-radius: 50%;
+
+
+}
+.info{
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+.info h2{
+   color: #008080;
+   
+}
+.info h3{
+    color: #008080;
+    font-size: 12px;
+}
+.info p{
+    color: #eefeee;
+    font-size: 10px;
+}
+.sec2 .button{
+    display: flex;
+    justify-content: space-evenly;
+}
+.button p{
+    color: #008080;
+    border: solid 1px #333;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;  
+    
+}
+.button p:hover{
+    background-color: #008080;
+    color: #eefeee;
+}
+.sec2 p{
+   margin-top: 10px;
+   font-size: 12px;
+}
+.sec2 li{
+    color: #008080;
+    padding: 5px;
+    font-size: 12px;
+}
+.aboutMe{
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+    flex-direction: column;
+
+
+}
+.aboutMe .sec1{
+    background-color: #eefeee;
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+   
+    
+}
+.aboutMe .sec2{
+    background-color: #eefeee;
+    width: 100%;
+    height: 400px;
+    margin-top: 10px;
+   
+    
+}
+.eduBg{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+
+}
+.eduBg div{
+    background-color: #008080;
+    width: 100%;
+    height: 170px;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
+.eduBg div h2{
+    color: #333;
+    text-align: center;
+}
+.eduBg div p{
+    color: #eefeee;
+    padding-left: 40px;
+    font-size: 12px;
+    
+
+}
+.skillBg{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    
+   
+    
+}
+.skillBg div{
+    background-color: #008080;
+    width: 40%;
+    height: 140px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+.skillBg div img{
+    width: 100%;
+    
+}
+.proSec{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+
+}
+.proSec div{
+    background-color: #008080;
+    width: 100%;
+    height: 170px;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
+.proSec div img{
+    width: 100%;
+    border-radius: 20px;
+    height: 170px;
+}
+.conSec{
+    background-color: #eefeee;
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+}
+.con1 input{
+    background-color: #008080;
+    color: #eefeee; 
+    width: 100%;
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.con2 input{
+    background-color: #008080;
+    color: #eefeee;
+    width: 100%;
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.con4 input{
+    background-color: #008080;
+    color: #eefeee;
+    width: 10%;
+    padding: 5px;
+    margin: auto;
+    margin-top: 20px;
+    
+}
+
+.con3 textarea{
+    margin: auto;
+    margin-top: 20px;
+    width: 100%;
+    background-color: #008080;
+    color: #eefeee;
+}
+}
